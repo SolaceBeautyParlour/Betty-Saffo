@@ -1,3 +1,4 @@
+// Betty Blog API Worker — configured by wrangler.toml
 const ORIGIN = "https://solacebeautyparlour.github.io";
 const REPO = "SolaceBeautyParlour/Betty-Saffo";
 const API = "https://api.github.com";
