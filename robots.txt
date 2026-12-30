@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://solacebeautyparlour.github.io/Betty-Saffo/sitemap.xml
