@@ -1,0 +1,9 @@
+name = "betty-blog-api"
+main = "worker.js"
+compatibility_date = "2026-12-30"
+account_id = "93ef13f82a5966ba26a57f37eff8136c"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "betty-blog-db"
+database_id = "d25b18ab-b544-4f61-b8f2-9333f7c58a48"
